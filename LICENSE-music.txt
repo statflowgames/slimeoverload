@@ -1,0 +1,2 @@
+Music composed for this game (js/songs.js) and recorded with FluidSynth and the GeneralUser GS SoundFont by S. Christian Collins,
+whose licence allows free use in private and commercial music. http://www.schristiancollins.com
